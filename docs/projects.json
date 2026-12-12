@@ -1,0 +1,26 @@
+[
+  {
+    "name": "AlpinoxiClient",
+    "category": "RUST LAUNCHER",
+    "mark": "A",
+    "description": "Microsoft, Ely.by ve çevrimdışı hesaplar için tek masaüstü deneyimi.",
+    "url": "#download",
+    "featured": true
+  },
+  {
+    "name": "OneLauncher",
+    "category": "UPSTREAM",
+    "mark": "OL",
+    "description": "AlpinoxiClient’in çekirdek Rust iskeleti ve temel launcher altyapısı.",
+    "url": "https://github.com/Polyfrost/OneLauncher",
+    "featured": false
+  },
+  {
+    "name": "OneForAllLauncher",
+    "category": "FEATURE FORK",
+    "mark": "OF",
+    "description": "Ely.by, çevrimdışı hesap ve çoklu hesap özelliklerinin kaynak çatalı.",
+    "url": "https://github.com/liwwyy/OneForAllLauncher",
+    "featured": false
+  }
+]

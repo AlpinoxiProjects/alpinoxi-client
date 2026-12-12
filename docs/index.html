@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070f20">
+  <title>AlpinoxiClient - Minecraft Launcher</title>
+  <meta name="description" content="AlpinoxiClient, Ely.by, çevrimdışı hesaplar, mod yönetimi ve performans paketleri sunan Rust tabanlı Minecraft launcher'ıdır.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#top" aria-label="AlpinoxiClient">
+      <span class="logo-mark">A</span>
+      <span>ALPINOXI</span>
+    </a>
+    <nav aria-label="Ana navigasyon">
+      <a href="#projects">Projeler</a>
+      <a href="#features">Özellikler</a>
+      <a href="#mods">Modlar</a>
+      <a href="#download">İndir</a>
+      <a class="nav-github" href="https://github.com/AlpinoxiProjects/alpinoxi-client">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">ALPINOXI PROJECTS</p>
+        <h1>İhtiyacınız olan tek <span>launcher.</span></h1>
+        <p class="lede">Microsoft, Ely.by ve çevrimdışı hesaplar; hızlı instance yönetimi, Modrinth modları ve performans paketleri tek deneyimde.</p>
+        <div class="hero-actions" id="download">
+          <a class="button primary" href="https://github.com/AlpinoxiProjects/alpinoxi-client/releases/latest">
+            <span>
+              <small>Windows için indir</small>
+              <strong>x64 Installer</strong>
+            </span>
+            <b>↓</b>
+          </a>
+          <a class="button icon-button" href="https://discord.com" aria-label="Destek"><span>☵</span><small>Destek</small></a>
+          <a class="button icon-button" href="https://github.com/AlpinoxiProjects/alpinoxi-client" aria-label="GitHub"><span>⌂</span><small>GitHub</small></a>
+        </div>
+        <p class="project-note">OneLauncher tabanlı açık kaynak proje · Ely.by ve çevrimdışı hesap desteği</p>
+      </div>
+
+      <div class="app-preview" aria-label="AlpinoxiClient arayüz önizlemesi">
+        <div class="window-bar">
+          <span></span><span></span><span></span>
+          <div class="window-title">ALPINOXI</div>
+        </div>
+        <div class="window-body">
+          <aside>
+            <div class="mini-logo">A</div>
+            <i class="active"></i><i></i><i></i><i></i>
+          </aside>
+          <section>
+            <div class="preview-heading">
+              <div>
+                <small>SELECT INSTANCE</small>
+                <strong>Fabric 1.21.11</strong>
+              </div>
+              <button>OYNA</button>
+            </div>
+            <div class="preview-cards">
+              <article><b>FPS</b><span>720+</span></article>
+              <article><b>HUD</b><span>6 araç</span></article>
+              <article><b>Mods</b><span>24 paket</span></article>
+            </div>
+            <div class="preview-list">
+              <div><i></i><span>Sodium</span><b>Etkin</b></div>
+              <div><i></i><span>Alpinoxi HUD</span><b>Etkin</b></div>
+              <div><i></i><span>Friends</span><b>Bağlı</b></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="section-heading">
+        <p class="kicker">ALPINOXI PROJECTS</p>
+        <h2>Bir ekosistem. Tek tasarım dili.</h2>
+        <p>Alpinoxi projeleri aynı marka, tema ve mimari standartlarını paylaşır.</p>
+      </div>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="feature-strip" id="features">
+      <article>
+        <span class="feature-icon">◎</span>
+        <div><strong>Üç hesap türü</strong><p>Microsoft, Ely.by ve çevrimdışı hesaplarda hızlı geçiş.</p></div>
+      </article>
+      <article>
+        <span class="feature-icon">▦</span>
+        <div><strong>Mod yönetimi</strong><p>Modrinth araması, kurulum ve instance bazlı paket kontrolü.</p></div>
+      </article>
+      <article>
+        <span class="feature-icon">◆</span>
+        <div><strong>Alpinoxi sosyal</strong><p>Kendi arkadaşlık, durum ve lobby altyapısı.</p></div>
+      </article>
+    </section>
+
+    <section class="mods-section" id="mods">
+      <div class="section-heading">
+        <p class="kicker">PERFORMANS VE ÖZELLİKLER</p>
+        <h2>Size özel bir mod seti.</h2>
+        <p>OneConfig gerektiren modlar kapatılır; alternatifler ve Alpinoxi modları kendi Rust/Java entegrasyonuyla hazırlanır.</p>
+      </div>
+      <div class="mod-grid">
+        <article><span class="mod-mark">S</span><strong>Sodium</strong><small>Performans</small></article>
+        <article><span class="mod-mark">L</span><strong>Lithium</strong><small>Sunucu optimizasyonu</small></article>
+        <article><span class="mod-mark">F</span><strong>FerriteCore</strong><small>Bellek</small></article>
+        <article><span class="mod-mark">H</span><strong>Alpinoxi HUD</strong><small>HUD düzenleyici</small></article>
+        <article><span class="mod-mark">C</span><strong>Alpinoxi Friends</strong><small>Sosyal sistem</small></article>
+        <article><span class="mod-mark">V</span><strong>Vignette</strong><small>Görsel paket</small></article>
+      </div>
+    </section>
+
+    <section class="account-section">
+      <div>
+        <p class="kicker">HIZLI GEÇİŞ</p>
+        <h2>Hesaplar arası tek tık.</h2>
+        <p>Microsoft, Ely.by veya çevrimdışı profilinizi kaydedin ve launcher içinden anında değiştirin.</p>
+      </div>
+      <div class="account-cards">
+        <article><b>M</b><span>Microsoft</span></article>
+        <article><b>E</b><span>Ely.by</span></article>
+        <article><b>O</b><span>Çevrimdışı</span></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span class="logo-mark">A</span><strong>AlpinoxiClient</strong></div>
+    <p>OneLauncher ve OneForAllLauncher kaynaklarından türetilmiştir.</p>
+  </footer>
+  <script src="./app.js"></script>
+</body>
+</html>
